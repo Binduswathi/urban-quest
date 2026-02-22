@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Urban Quest - Your Travel Adventure Begins</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+    <link href="https://ai-public.creatie.ai/gen_page/tailwind-custom.css" rel="stylesheet"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.5?plugins=forms@0.5.7,typography@0.5.13,aspect-ratio@0.4.2,container-queries@0.1.1"></script>
+    <script src="https://ai-public.creatie.ai/gen_page/tailwind-config.min.js" data-color="#000000" data-border-radius="small"></script>
+    <style>
+        .parallax-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #1a2a3d 0%, #2A4B7C 100%);
+        }
+        .logo-container {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        .compass {
+            animation: rotate 20s linear infinite;
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center overflow-hidden bg-gray-900">
+    <div class="parallax-bg"></div>
+    <div id="particles-js"></div>
+    
+    <main class="relative z-10 text-center">
+        <div class="logo-container space-y-6">
+            <div class="flex items-center justify-center mb-8">
+                <i class="fas fa-compass text-8xl text-white compass opacity-80"></i>
+            </div>
+            <h1 class="text-6xl font-bold text-white font-[&#39;Playfair_Display&#39;] tracking-wider mb-4">
+                Urban Quest
+            </h1>
+            <p class="text-xl text-gray-300 font-[&#39;Poppins&#39;] tracking-wide max-w-md mx-auto">City Secrets For Young Explorers</p>
+            <div class="mt-12">
+                <button onclick="location.href='page2.html'" class="!rounded-button bg-white text-custom hover:bg-gray-100 font-semibold py-3 px-8 text-lg transition-all duration-300 transform hover:scale-105">Vibe Check</button>
+            </div>
+        </div>
+    </main>
+    <script>
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 80, density: { enable: true, value_area: 800 } },
+                color: { value: '#ffffff' },
+                shape: { type: 'circle' },
+                opacity: { value: 0.2, random: true },
+                size: { value: 3, random: true },
+                move: {
+                    enable: true,
+                    speed: 1,
+                    direction: 'none',
+                    random: true,
+                    straight: false,
+                    out_mode: 'out'
+                }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: {
+                    onhover: { enable: true, mode: 'repulse' },
+                    resize: true
+                }
+            }
+        });
+        document.addEventListener('DOMContentLoaded', () => {
+            gsap.to('.logo-container', {
+                duration: 1.5,
+                opacity: 1,
+                scale: 1,
+                ease: 'power3.out'
+            });
+            const parallaxBg = document.querySelector('.parallax-bg');
+            document.addEventListener('mousemove', (e) => {
+                const mouseX = e.clientX / window.innerWidth;
+                const mouseY = e.clientY / window.innerHeight;
+                gsap.to(parallaxBg, {
+                    duration: 1,
+                    x: mouseX * 50,
+                    y: mouseY * 50,
+                    ease: 'power1.out'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Commute Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+    <link href="https://ai-public.creatie.ai/gen_page/tailwind-custom.css" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com/3.4.5?plugins=forms@0.5.7,typography@0.5.13,aspect-ratio@0.4.2,container-queries@0.1.1"></script><script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script><script src="https://unpkg.com/react@18/umd/react.production.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ai-public.creatie.ai/gen_page/tailwind-config.min.js" data-color="#000000" data-border-radius="small"></script>
+</head>
+<body class="font-[Inter] transition-all duration-300 relative text-white">
+    
+    <div class="min-h-screen relative z-10 bg-fixed bg-cover bg-center" style="background-image: url(&#39;https://images.unsplash.com/photo-1557683316-973673baf926?q=80&amp;w=1200&amp;auto=format&amp;fit=crop&#39;); background-size: cover; background-position: center; background-repeat: no-repeat; position: relative;"><div class="absolute inset-0 -z-10 h-full w-full bg-gradient-to-br from-black/70 to-indigo-900/50"><div class="absolute inset-0 bg-gradient-to-r from-transparent via-gray-200/50 to-transparent"></div></div>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-16">
+                    <div class="flex">
+                        <div class="hidden">
+                            
+                        </div>
+                    </div>
+                    <div class="flex items-center"><div class="mr-4"><input type="text" class="form-control bg-white/90 text-gray-900 border-0 rounded-pill shadow-sm w-[800px] text-xl py-3" placeholder="Search locations..."/></div>
+                        <button class="btn btn-primary rounded-pill d-flex align-items-center">
+                            <i class="fas fa-plus mr-2"></i>Add Route
+                        </button>
+                        <div class="ml-4 relative">
+                            <button class="flex items-center">
+                                <img class="h-8 w-8 rounded-full" src="C:\Users\divya\OneDrive\Documents\uicode\human.jpg"/>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <main class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="col-span-8">
+                    <div class="card bg-white/100 shadow-lg mb-4">
+                        <div class="flex justify-between items-center mb-6">
+                            <h2 class="text-2xl font-semibold text-gray-900">Current Conditions</h2>
+                            <span class="text-gray-500">Updated 5 min ago</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6 transform transition-all duration-500 hover:scale-105 hover:shadow-xl border border-blue-100">
+                                <div class="flex items-center">
+                                    <i class="fas fa-cloud-sun text-4xl text-custom mr-4"></i>
+                                    <div>
+                                        <p class="text-gray-600">Weather</p>
+                                        <p class="text-xl font-semibold text-gray-900">72°F Partly Cloudy</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-6 transform transition-all duration-500 hover:scale-105 hover:shadow-xl border border-green-100">
+                                <div class="flex items-center">
+                                    <i class="fas fa-car text-4xl text-custom mr-4"></i>
+                                    <div>
+                                        <p class="text-gray-600">Traffic</p>
+                                        <p class="text-xl font-semibold text-gray-900">Moderate</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card bg-white/100 shadow-lg mb-4">
+                        <h2 class="text-2xl font-semibold mb-6 text-gray-900">Saved Routes</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6 hover:border-purple-400 cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-xl hover:-translate-y-2 border-2"><div class="flex justify-between items-center mb-2"><h3 class="font-semibold">Home → Office</h3><span class="text-custom">25 min</span></div><p class="text-gray-500 text-sm">Via Highway 101</p></div><div class="bg-gradient-to-br from-orange-50 to-yellow-50 rounded-xl p-6 hover:border-orange-400 cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-xl hover:-translate-y-2 border-2"><div class="flex justify-between items-center mb-2"><h3 class="font-semibold">Office → Gym</h3><span class="text-custom">15 min</span></div><p class="text-gray-500 text-sm">Via Main Street</p></div><div class="bg-gradient-to-br from-teal-50 to-cyan-50 rounded-xl p-6 hover:border-teal-400 cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-xl hover:-translate-y-2 border-2"><div class="flex justify-between items-center mb-2"><h3 class="font-semibold">Home → Shopping Mall</h3><span class="text-custom">35 min</span></div><p class="text-gray-500 text-sm">Via Downtown</p></div><div class="bg-gradient-to-br from-rose-50 to-red-50 rounded-xl p-6 hover:border-rose-400 cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-xl hover:-translate-y-2 border-2"><div class="flex justify-between items-center mb-2"><h3 class="font-semibold">Office → Restaurant</h3><span class="text-custom">20 min</span></div><p class="text-gray-500 text-sm">Via Market Street</p></div></div>
+                    </div>
+                    <div class="card bg-white/100 shadow-lg">
+                        <h2 class="text-2xl font-semibold mb-6 text-gray-900">Route Statistics</h2>
+                        <div id="routeChart" style="height: 300px;"></div>
+                    </div>
+                </div>
+                <div class="col-span-4">
+                    <div class="card bg-white/100 shadow-lg mb-4">
+                        <h2 class="text-2xl font-semibold mb-6 text-gray-900">Alerts</h2>
+                        <div class="space-y-4"><div class="flex items-start p-6 bg-red-50/90 rounded-xl transform transition-all duration-500 hover:scale-105 hover:shadow-lg hover:translate-x-2"><i class="fas fa-exclamation-triangle text-red-600 mt-1 mr-3"></i><div><p class="font-semibold text-red-600">Accident on Highway 101</p><p class="text-sm text-red-500">Expected delay: 20 minutes</p></div></div><div class="flex items-start p-6 bg-yellow-50/90 rounded-xl transform transition-all duration-500 hover:scale-105 hover:shadow-lg hover:translate-x-2 mt-4"><i class="fas fa-construction text-yellow-600 mt-1 mr-3"></i><div><p class="font-semibold text-yellow-600">Road Work on Main St</p><p class="text-sm text-yellow-500">Lane closure until 5 PM</p></div></div><div class="flex items-start p-6 bg-blue-50/90 rounded-xl transform transition-all duration-500 hover:scale-105 hover:shadow-lg hover:translate-x-2 mt-4"><i class="fas fa-info-circle text-blue-600 mt-1 mr-3"></i><div><p class="font-semibold text-blue-600">Heavy Traffic Alert</p><p class="text-sm text-blue-500">Downtown area congested</p></div></div></div>
+                    </div>
+                    <div class="card bg-white/100 shadow-lg">
+                        <h2 class="text-2xl font-semibold mb-6 text-gray-900">Quick Actions</h2>
+                        <div class="space-y-4"><button class="!rounded-button w-full bg-custom text-white py-2 px-4 flex items-center justify-center transform transition-all duration-500 hover:scale-105 hover:shadow-lg hover:-translate-y-1"><i class="fas fa-navigation mr-2"></i>Start Navigation</button><button class="!rounded-button w-full border border-custom text-custom py-2 px-4 flex items-center justify-center transform transition-all duration-500 hover:scale-105 hover:bg-custom hover:text-white hover:-translate-y-1 mt-4"><i class="fas fa-route mr-2"></i>View Detailed Routes</button><button class="!rounded-button w-full border border-gray-300 text-gray-700 py-2 px-4 flex items-center justify-center transform transition-all duration-500 hover:scale-105 hover:bg-gray-100 hover:-translate-y-1 mt-4"><i class="fas fa-bell mr-2"></i>Set New Alert</button><button class="!rounded-button w-full border border-gray-300 text-gray-700 py-2 px-4 flex items-center justify-center transform transition-all duration-500 hover:scale-105 hover:bg-gray-100 hover:-translate-y-1 mt-4"><i class="fas fa-cog mr-2"></i>Settings</button></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+    <script>const chart = echarts.init(document.getElementById('routeChart')); const option = { animation: true, animationDuration: 1000, animationEasing: 'cubicInOut', tooltip: { trigger: 'axis', backgroundColor: 'rgba(0, 0, 0, 0.8)', borderRadius: 8, padding: [8, 12] }, xAxis: { type: 'category', data: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], axisLine: { lineStyle: { color: '#888' } } }, yAxis: { type: 'value', name: 'Minutes', axisLine: { lineStyle: { color: '#888' } } }, series: [{ data: [25, 28, 22, 30, 24, 20, 18], type: 'line', smooth: true, lineStyle: { color: '#4F46E5', width: 3 }, itemStyle: { color: '#4F46E5', borderWidth: 2 }, symbolSize: 8, areaStyle: { color: { type: 'linear', x: 0, y: 0, x2: 0, y2: 1, colorStops: [{ offset: 0, color: 'rgba(79, 70, 229, 0.3)' }, { offset: 1, color: 'rgba(79, 70, 229, 0)' }] } } }] }; chart.setOption(option);</script>
+    <div class="text-center my-6">
+        <button onclick="location.href='page3.html'" class="btn btn-primary rounded-pill px-4 py-2">
+            Let's Go 
+        </button>
+    </div>

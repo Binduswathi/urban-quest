@@ -1,0 +1,11 @@
+/* è‡ªå®šä¹‰åª’ä½“æŸ¥è¯¢è®¾ç½®æ ¹å­—ä½“å¤§å° */
+@media (max-width: 640px) {
+    html {
+        font-size: 14px;
+    }
+}
+@media (width>640px) {
+    html {
+        font-size: 16px;
+    }
+}
